@@ -31,7 +31,7 @@ a { color: inherit; }
 .kicker { display: flex; align-items: center; gap: 9px; margin: 0 0 30px; color: #5c6558; font-size: 10px; }
 .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #81a92f; box-shadow: 0 0 0 4px #81a92f20; }
 .kicker-year { color: #969b90; }
-.hero h1 { margin: 0; max-width: 700px; font-size: clamp(58px, 7.7vw, 102px); line-height: 1.07; letter-spacing: -.075em; font-weight: 700; }
+.hero h1 { margin: 0; max-width: 740px; font-size: clamp(58px, 6.2vw, 82px); line-height: 1.12; letter-spacing: -.075em; font-weight: 700; }
 .hero h1 em, .contact-row h2 em { color: #687d43; font-family: var(--serif); font-weight: 400; letter-spacing: -.07em; }
 .hero-lede { margin: 26px 0 26px; color: var(--muted); font-size: 15px; line-height: 1.95; }
 .hero-ctas { display: flex; align-items: center; gap: 12px; }
